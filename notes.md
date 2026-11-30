@@ -1,4 +1,5 @@
-Today's Task Completed.(30-Nov-2026)
-1.Installed Install PostgreSQL
-2.Brazilian E-Commerce Public Dataset by Olist", downloaded the zip and extracted the 9 CSVs into a folder like D:\olist.
-3.notes.md created.
+## 30-Nov-2026 — Day 1
+- Installed PostgreSQL + pgAdmin
+- Downloaded Olist dataset, extracted 9 CSVs to D:\olist
+- Created repo and notes.md
+**Next:** create tables and load CSVs
